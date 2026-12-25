@@ -91,6 +91,7 @@ Write the markup with your own classes. The behaviour looks for these elements i
 What it does:
 
 - An invalid address sets `aria-invalid="true"` on the input and shows the form's invalid message in the status element. `aria-invalid` is cleared for every other outcome, because a server error isn't the address's fault.
+- Editing the address clears the error message and `aria-invalid`, so a corrected address stops looking wrong before the next submit.
 - While the request runs, the button gets `aria-busy="true"`. It is not disabled, since disabling the focused button drops focus to `<body>`.
 - On success the form hides, the confirmation shows with the address filled in, and its heading takes focus.
 - Errors toggle a class on the status element, `text-error` by default. Pass `errorClass` to use another.

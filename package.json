@@ -1,6 +1,6 @@
 {
   "name": "@vdaluz/astro-opt-in-newsletter",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Consent-first newsletter signup for Astro on Cloudflare Workers: a fail-closed subscribe handler for Listmonk-style public subscription endpoints and an accessible form behaviour, with no tracking and no popups.",
   "keywords": [
     "astro",

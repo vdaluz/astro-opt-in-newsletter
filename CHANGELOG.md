@@ -4,6 +4,12 @@ All notable changes to this project are documented here. Format loosely follows 
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-25
+
+### Fixed
+
+- `initNewsletterSignup` clears the error message, its error class and `aria-invalid` when the visitor edits the address. Before, they stayed until the next submit, even once the address was valid.
+
 ## [0.1.0] - 2026-11-13
 
 ### Added

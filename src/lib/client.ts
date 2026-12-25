@@ -40,6 +40,8 @@ export function initNewsletterSignup(root: HTMLElement, options: NewsletterSignu
     emailInput.setAttribute('aria-invalid', fieldInvalid ? 'true' : 'false');
   };
 
+  emailInput.addEventListener('input', () => setStatus(''));
+
   let submitting = false;
 
   form.addEventListener('submit', async (event) => {
